@@ -1,0 +1,19 @@
+# Render blueprint: New > Blueprint > pick this repo, then fill in the two secrets.
+services:
+  - type: web
+    name: creative-agent
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22.22.0
+      - key: FAL_KEY
+        sync: false
+      - key: APP_LOGIN_ID
+        sync: false
+      - key: APP_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
