@@ -1,5 +1,6 @@
 # Creative Agent
-
+**Live demo:** https://creative-agent-uraa.onrender.com/
+Login details are in the submission email. The free server sleeps when idle, so the first load can take up to a minute.
 Chat with an agent that creates and edits images, built on the fal Agent SDK.
 
 ## Version 1 (shipped)
